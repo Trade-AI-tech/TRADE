@@ -7,38 +7,38 @@
   "yahooName": "Gold Feb 27",
   "timeframe": "15m",
   "interval": "15m",
-  "fetchedAt": "2026-12-19T23:58:42.345Z",
+  "fetchedAt": "2026-12-21T00:39:57.264Z",
   "request": {
     "mode": "range",
     "range": "1mo"
   },
   "actualFrom": "2026-08-02T22:00:00.000Z",
-  "actualTo": "2026-12-18T21:45:00.000Z",
-  "bars": 8946,
+  "actualTo": "2026-12-21T00:15:00.000Z",
+  "bars": 8952,
   "exchangeTimezone": "America/New_York",
   "firstTradeDate": "2000-08-30T04:00:00.000Z",
   "priceBasis": "indicators.quote[0] — ปรับ split ย้อนหลังแล้ว ไม่ได้หักปันผล (ชุดเดียวกับที่ src/lib/market-data.ts ใช้จริง)",
   "splits": [],
   "dividendCount": 0,
   "fetchIssues": {
-    "rawBars": 2319,
-    "unclosedDropped": 0,
-    "nullOrNaN": 463,
+    "rawBars": 2134,
+    "unclosedDropped": 1,
+    "nullOrNaN": 432,
     "outOfOrderFromSource": 0,
     "sanitizerDropped": 0,
     "sanitizerRepaired": 0
   },
   "coverage": {
-    "bars": 8946,
+    "bars": 8952,
     "from": "2026-08-02T22:00:00.000Z",
-    "to": "2026-12-18T21:45:00.000Z",
-    "spanDays": 137.99,
-    "tradingDays": 118,
-    "barsPerDay": 64.8,
-    "gapCount": 98,
+    "to": "2026-12-21T00:15:00.000Z",
+    "spanDays": 140.09,
+    "tradingDays": 120,
+    "barsPerDay": 63.9,
+    "gapCount": 99,
     "gapsByKind": {
       "พักรายวัน": 78,
-      "สุดสัปดาห์": 18,
+      "สุดสัปดาห์": 19,
       "อธิบายไม่ได้": 2
     },
     "unexplainedGaps": [
@@ -61,24 +61,24 @@
   "collector": {
     "script": "scripts/collect-15m.mjs",
     "note": "ไฟล์นี้สะสมทีละรอบ ตัวเลขในหัวจึงขยับเฉพาะรอบที่มีแท่งเปลี่ยนจริง",
-    "runsWithNewData": 92,
+    "runsWithNewData": 93,
     "firstRunAt": "2026-09-01T05:53:00.025Z",
-    "lastRunAt": "2026-12-19T23:58:42.345Z",
+    "lastRunAt": "2026-12-21T00:39:57.264Z",
     "lastRun": {
-      "added": 0,
-      "replaced": 3,
-      "identical": 1853,
-      "rawBars": 2319,
-      "unclosedDropped": 0,
-      "nullOrNaN": 463,
+      "added": 6,
+      "replaced": 0,
+      "identical": 1695,
+      "rawBars": 2134,
+      "unclosedDropped": 1,
+      "nullOrNaN": 432,
       "outOfOrderFromSource": 0,
       "sanitizerDropped": 0,
       "sanitizerRepaired": 0
     },
     "totals": {
-      "added": 8946,
+      "added": 8952,
       "replaced": 38141,
-      "unclosedDropped": 98,
+      "unclosedDropped": 99,
       "sanitizerDropped": 0,
       "sanitizerRepaired": 0
     }
@@ -9029,6 +9029,12 @@
     {"timestamp":"2026-12-18T21:00:00.000Z","open":3664.800048828125,"high":3671.699951171875,"low":3664.800048828125,"close":3671.199951171875,"volume":644},
     {"timestamp":"2026-12-18T21:15:00.000Z","open":3670.699951171875,"high":3670.699951171875,"low":3667.39990234375,"close":3669.699951171875,"volume":264},
     {"timestamp":"2026-12-18T21:30:00.000Z","open":3669.39990234375,"high":3674.39990234375,"low":3669.39990234375,"close":3673.199951171875,"volume":309},
-    {"timestamp":"2026-12-18T21:45:00.000Z","open":3673.10009765625,"high":3677.89990234375,"low":3672.800048828125,"close":3677.89990234375,"volume":666}
+    {"timestamp":"2026-12-18T21:45:00.000Z","open":3673.10009765625,"high":3677.89990234375,"low":3672.800048828125,"close":3677.89990234375,"volume":666},
+    {"timestamp":"2026-12-20T23:00:00.000Z","open":3682.800048828125,"high":3687,"low":3682.699951171875,"close":3686.39990234375,"volume":177},
+    {"timestamp":"2026-12-20T23:15:00.000Z","open":3686.800048828125,"high":3687.89990234375,"low":3682.5,"close":3685.10009765625,"volume":337},
+    {"timestamp":"2026-12-20T23:30:00.000Z","open":3685.10009765625,"high":3686.5,"low":3684.10009765625,"close":3685.5,"volume":173},
+    {"timestamp":"2026-12-20T23:45:00.000Z","open":3685.300048828125,"high":3693.699951171875,"low":3685.300048828125,"close":3691.800048828125,"volume":743},
+    {"timestamp":"2026-12-21T00:00:00.000Z","open":3691.5,"high":3692.60009765625,"low":3684.39990234375,"close":3691.199951171875,"volume":588},
+    {"timestamp":"2026-12-21T00:15:00.000Z","open":3691,"high":3704.699951171875,"low":3689,"close":3703.300048828125,"volume":956}
   ]
 }
