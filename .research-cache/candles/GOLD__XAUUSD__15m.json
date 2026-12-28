@@ -7,39 +7,39 @@
   "yahooName": "Gold Feb 27",
   "timeframe": "15m",
   "interval": "15m",
-  "fetchedAt": "2026-12-25T01:41:59.626Z",
+  "fetchedAt": "2026-12-28T01:35:55.188Z",
   "request": {
     "mode": "range",
     "range": "1mo"
   },
   "actualFrom": "2026-08-02T22:00:00.000Z",
-  "actualTo": "2026-12-24T18:00:00.000Z",
-  "bars": 9261,
+  "actualTo": "2026-12-28T01:15:00.000Z",
+  "bars": 9271,
   "exchangeTimezone": "America/New_York",
   "firstTradeDate": "2000-08-30T04:00:00.000Z",
   "priceBasis": "indicators.quote[0] — ปรับ split ย้อนหลังแล้ว ไม่ได้หักปันผล (ชุดเดียวกับที่ src/lib/market-data.ts ใช้จริง)",
   "splits": [],
   "dividendCount": 0,
   "fetchIssues": {
-    "rawBars": 2238,
-    "unclosedDropped": 0,
-    "nullOrNaN": 436,
+    "rawBars": 2138,
+    "unclosedDropped": 1,
+    "nullOrNaN": 432,
     "outOfOrderFromSource": 0,
     "sanitizerDropped": 0,
     "sanitizerRepaired": 0
   },
   "coverage": {
-    "bars": 9261,
+    "bars": 9271,
     "from": "2026-08-02T22:00:00.000Z",
-    "to": "2026-12-24T18:00:00.000Z",
-    "spanDays": 143.83,
-    "tradingDays": 123,
-    "barsPerDay": 64.4,
-    "gapCount": 103,
+    "to": "2026-12-28T01:15:00.000Z",
+    "spanDays": 147.14,
+    "tradingDays": 125,
+    "barsPerDay": 63,
+    "gapCount": 104,
     "gapsByKind": {
       "พักรายวัน": 81,
       "สุดสัปดาห์": 19,
-      "อธิบายไม่ได้": 3
+      "อธิบายไม่ได้": 4
     },
     "unexplainedGaps": [
       {
@@ -62,30 +62,37 @@
         "missingBars": 38,
         "hours": 9.75,
         "kind": "อธิบายไม่ได้"
+      },
+      {
+        "from": "2026-12-24T18:00:00.000Z",
+        "to": "2026-12-27T23:00:00.000Z",
+        "missingBars": 307,
+        "hours": 77,
+        "kind": "อธิบายไม่ได้"
       }
     ]
   },
   "collector": {
     "script": "scripts/collect-15m.mjs",
     "note": "ไฟล์นี้สะสมทีละรอบ ตัวเลขในหัวจึงขยับเฉพาะรอบที่มีแท่งเปลี่ยนจริง",
-    "runsWithNewData": 97,
+    "runsWithNewData": 98,
     "firstRunAt": "2026-09-01T05:53:00.025Z",
-    "lastRunAt": "2026-12-25T01:41:59.626Z",
+    "lastRunAt": "2026-12-28T01:35:55.188Z",
     "lastRun": {
-      "added": 28,
-      "replaced": 4,
-      "identical": 1770,
-      "rawBars": 2238,
-      "unclosedDropped": 0,
-      "nullOrNaN": 436,
+      "added": 10,
+      "replaced": 1,
+      "identical": 1694,
+      "rawBars": 2138,
+      "unclosedDropped": 1,
+      "nullOrNaN": 432,
       "outOfOrderFromSource": 0,
       "sanitizerDropped": 0,
       "sanitizerRepaired": 0
     },
     "totals": {
-      "added": 9261,
-      "replaced": 38151,
-      "unclosedDropped": 103,
+      "added": 9271,
+      "replaced": 38152,
+      "unclosedDropped": 104,
       "sanitizerDropped": 0,
       "sanitizerRepaired": 0
     }
@@ -7657,7 +7664,7 @@
     {"timestamp":"2026-11-27T17:30:00.000Z","open":3667,"high":3667,"low":3659.10009765625,"close":3659.199951171875,"volume":1635},
     {"timestamp":"2026-11-27T17:45:00.000Z","open":3659.39990234375,"high":3675.89990234375,"low":3655,"close":3674.60009765625,"volume":3489},
     {"timestamp":"2026-11-27T18:00:00.000Z","open":3674.60009765625,"high":3682.300048828125,"low":3672.10009765625,"close":3674.199951171875,"volume":1817},
-    {"timestamp":"2026-11-29T23:00:00.000Z","open":3692.800048828125,"high":3701.699951171875,"low":3691.60009765625,"close":3698,"volume":2413},
+    {"timestamp":"2026-11-29T23:00:00.000Z","open":3692.800048828125,"high":3701.699951171875,"low":3691.60009765625,"close":3698,"volume":708},
     {"timestamp":"2026-11-29T23:15:00.000Z","open":3697.300048828125,"high":3729.39990234375,"low":3696.800048828125,"close":3721.89990234375,"volume":2672},
     {"timestamp":"2026-11-29T23:30:00.000Z","open":3721.10009765625,"high":3725.60009765625,"low":3714,"close":3715.699951171875,"volume":1252},
     {"timestamp":"2026-11-29T23:45:00.000Z","open":3715.60009765625,"high":3721.699951171875,"low":3706.39990234375,"close":3720.39990234375,"volume":1209},
@@ -9351,6 +9358,16 @@
     {"timestamp":"2026-12-24T17:15:00.000Z","open":3648.699951171875,"high":3650,"low":3645.199951171875,"close":3646.199951171875,"volume":1626},
     {"timestamp":"2026-12-24T17:30:00.000Z","open":3646.10009765625,"high":3648.5,"low":3644.800048828125,"close":3648,"volume":651},
     {"timestamp":"2026-12-24T17:45:00.000Z","open":3648,"high":3648,"low":3640.199951171875,"close":3644.800048828125,"volume":918},
-    {"timestamp":"2026-12-24T18:00:00.000Z","open":3645.199951171875,"high":3648.39990234375,"low":3644.800048828125,"close":3647.60009765625,"volume":722}
+    {"timestamp":"2026-12-24T18:00:00.000Z","open":3645.199951171875,"high":3648.39990234375,"low":3644.800048828125,"close":3647.60009765625,"volume":722},
+    {"timestamp":"2026-12-27T23:00:00.000Z","open":3659.699951171875,"high":3659.89990234375,"low":3645.10009765625,"close":3645.5,"volume":769},
+    {"timestamp":"2026-12-27T23:15:00.000Z","open":3645.60009765625,"high":3647.39990234375,"low":3642.60009765625,"close":3644.89990234375,"volume":465},
+    {"timestamp":"2026-12-27T23:30:00.000Z","open":3644.60009765625,"high":3644.89990234375,"low":3636.699951171875,"close":3641.5,"volume":686},
+    {"timestamp":"2026-12-27T23:45:00.000Z","open":3641.10009765625,"high":3642.60009765625,"low":3636,"close":3636.10009765625,"volume":495},
+    {"timestamp":"2026-12-28T00:00:00.000Z","open":3636.39990234375,"high":3636.60009765625,"low":3629.5,"close":3634.199951171875,"volume":1234},
+    {"timestamp":"2026-12-28T00:15:00.000Z","open":3634.60009765625,"high":3641.300048828125,"low":3632.5,"close":3635.5,"volume":582},
+    {"timestamp":"2026-12-28T00:30:00.000Z","open":3635.199951171875,"high":3635.300048828125,"low":3630.5,"close":3630.60009765625,"volume":400},
+    {"timestamp":"2026-12-28T00:45:00.000Z","open":3630.89990234375,"high":3650.39990234375,"low":3630.5,"close":3648.800048828125,"volume":1263},
+    {"timestamp":"2026-12-28T01:00:00.000Z","open":3648.800048828125,"high":3657.199951171875,"low":3643.199951171875,"close":3653.800048828125,"volume":2078},
+    {"timestamp":"2026-12-28T01:15:00.000Z","open":3653.699951171875,"high":3653.800048828125,"low":3638.10009765625,"close":3641.199951171875,"volume":958}
   ]
 }
